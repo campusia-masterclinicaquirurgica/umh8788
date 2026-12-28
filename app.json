@@ -1,0 +1,143 @@
+{
+  "slug": "umh8788",
+  "name": "umh8788",
+  "tagline": "Neoplasias hepatobiliopancreáticas (UMH 8788)",
+  "description": "Ocho laboratorios sobre neoplasias hepatobiliopancreáticas (Child-Pugh y MELD, estadio BCLC, criterios de Milán y up-to-seven, remanente hepático, puntuación de Fong, resecabilidad del páncreas y fístula pancreática, NMPI según Fukuoka y Bismuth-Corlette) y un espacio para preparar los casos clínicos, para la asignatura 8788 del Máster Universitario en Investigación Clínica y Quirúrgica (UMH).",
+  "eyebrow": "UMH 8788 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Hígado, páncreas y vía biliar: *del estadio a la decisión*",
+  "lede": "Ocho laboratorios y tus casos clínicos.",
+  "logo_icon": "layers",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "casos.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh8788 · Hepatobiliary and pancreatic neoplasms"
+    },
+    "pt": {
+      "title": "umh8788 · Neoplasias hepatobiliopancreáticas"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "José Manuel Ramia Ángel",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-1186-953X"
+    },
+    {
+      "name": "Celia Villodre Tudela",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-3532-932X"
+    },
+    {
+      "name": "Silvia Carbonell Morote",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5013-3923"
+    },
+    {
+      "name": "Cristina Alenda González",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-0560-1759"
+    },
+    {
+      "name": "Cándido Fernando Alcázar López",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0001-9726-9310"
+    },
+    {
+      "name": "Alicia Calero Amaro",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco Javier Irurzun López",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "José Ramón Aparicio Tormo",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Ana Lucía Yuste Izquierdo",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Luis Sabater Ortí",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0002-7510-8118"
+    },
+    {
+      "name": "Dimitri Dorcaratto",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0001-9807-4689"
+    },
+    {
+      "name": "Mario Serradilla Martín",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Gerardo Blanco Fernández",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0003-4845-5306"
+    },
+    {
+      "name": "Víctor López López",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Marina Garcés Albir",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0001-9474-6521"
+    },
+    {
+      "name": "Andrea Bosca Robledo",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "David Calatayud Mizrahi",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0001-6135-5313"
+    },
+    {
+      "name": "Javier Mapouey",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Belinda Sánchez Pérez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)"
+    },
+    {
+      "name": "Paola Melgar Requena",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8788)",
+      "orcid": "0000-0001-8559-9400"
+    }
+  ],
+  "version": "0.9.0"
+}
